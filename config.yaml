@@ -1,0 +1,113 @@
+# Sentinel-EGX v5.0 Configuration
+# Simple, human-readable, tunable
+
+# Account defaults
+account:
+  default_size_egp: 100000
+  risk_per_trade_pct: 1.0
+  max_position_pct: 10.0
+  lot_size: 100
+
+# Setup rules
+setup_rules:
+  min_bars: 200
+  rsi_min: 30.0
+  rsi_max: 70.0
+  min_volume_ratio: 1.0
+  min_atr_pct: 0.5
+  max_atr_pct: 5.0
+  max_entry_distance_pct: 2.0
+  min_rr: 2.0
+  atr_stop_multiplier: 1.5
+  target_rr: 2.5
+
+# EGX Ticker Universe (top 50 liquid)
+tickers:
+  - COMI.EGX
+  - HRHO.EGX
+  - TMGH.EGX
+  - ETEL.EGX
+  - PHDC.EGX
+  - VLMR.EGX
+  - GBCO.EGX
+  - MNHD.EGX
+  - ORWE.EGX
+  - RAYA.EGX
+  - ABUK.EGX
+  - MCQE.EGX
+  - AMOC.EGX
+  - EAST.EGX
+  - EGCH.EGX
+  - BTFH.EGX
+  - EGAL.EGX
+  - JUFO.EGX
+  - ORHD.EGX
+  - OIH.EGX
+  - ADIB.EGX
+  - ARCC.EGX
+  - ORAS.EGX
+  - EMFD.EGX
+  - EFID.EGX
+  - ISPH.EGX
+  - FWRY.EGX
+  - RMDA.EGX
+  - EFIH.EGX
+  - CCAP.EGX
+  - DSCW.EGX
+  - MEPA.EGX
+  - ATQA.EGX
+  - UNIT.EGX
+  - ZMID.EGX
+  - MPCO.EGX
+  - AJWA.EGX
+  - ASPI.EGX
+  - COSG.EGX
+  - CNFN.EGX
+  - EGTS.EGX
+  - MPRC.EGX
+  - ETRS.EGX
+  - EHDR.EGX
+  - KABO.EGX
+  - ELSH.EGX
+  - SVCE.EGX
+  - AMER.EGX
+  - GTHE.EGX
+  - SUGR.EGX
+
+# EGX Market Segments (T+0 eligible)
+t0_tickers:
+  - COMI.EGX
+  - HRHO.EGX
+  - ETEL.EGX
+  - FWRY.EGX
+  - ORWE.EGX
+  - EFIH.EGX
+  - TMGH.EGX
+  - ISPH.EGX
+  - SUGR.EGX
+  - EAST.EGX
+  - CLHO.EGX
+  - ABUK.EGX
+  - ESRS.EGX
+  - MFPC.EGX
+  - SKPC.EGX
+  - AMOC.EGX
+  - CIRA.EGX
+  - DCRC.EGX
+  - SAUD.EGX
+  - PHDC.EGX
+  - HELI.EGX
+  - EFID.EGX
+  - POUL.EGX
+  - IRON.EGX
+  - SPMD.EGX
+  - RMDA.EGX
+  - MENA.EGX
+
+# Price limits by segment (as decimal)
+price_limits:
+  high_activity: 0.20
+  moderate_activity: 0.20
+  low_activity: 0.05
+  egx30: 0.30
+  egx70: 0.15
